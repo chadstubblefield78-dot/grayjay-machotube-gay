@@ -1,0 +1,25 @@
+{
+	"name": "MachoTube (Gay Male Only)",
+	"description": "Gay-male-only MachoTube plugin for Grayjay",
+	"author": "Chad Stubblefield",
+	"authorUrl": "",
+	"platformUrl": "https://www.machotube.tv",
+	"sourceUrl": "https://raw.githubusercontent.com/chadstubblefield78-dot/grayjay-machotube-gay/refs/heads/gay-category/MachoTubeConfig.json",
+	"repositoryUrl": "https://github.com/chadstubblefield78-dot/grayjay-machotube-gay",
+	"scriptUrl": "https://raw.githubusercontent.com/chadstubblefield78-dot/grayjay-machotube-gay/refs/heads/gay-category/MachoTubeScript.js",
+	"version": 2,
+	"scriptPublicKey": "",
+	"scriptSignature": "",
+	"iconUrl": "",
+	"id": "2d9e7c14-5a8b-4f31-9c2d-7e8f9a0b1c2d",
+	"packages": [
+		"Http",
+		"DOMParser"
+	],
+	"allowAllHttpHeaderAccess": true,
+	"allowEval": true,
+	"allowUrls": [
+		".machotube.tv",
+		".machotube.com"
+	]
+}
